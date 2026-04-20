@@ -1,0 +1,27 @@
+{
+  "name": "study-night",
+  "version": "1.0.0",
+  "description": "A digital flashcard study application for the modern world",
+  "license": "MIT",
+  "type": "module",
+  "source": "index.html",
+  "scripts": {
+    "gulp": "npx gulp",
+    "gulp:test": "npx gulp test",
+    "gulp:build": "npx gulp build",
+    "gulp:cypress": "npx gulp cypress",
+    "test": "npx mocha test/shuffle.js",
+    "start": "npx parcel index.html",
+    "build": "npx parcel build index.html --dist-dir dist"
+  },
+  "devDependencies": {
+    "chai": "^4.3.10",
+    "cypress": "^13.6.1",
+    "eslint": "^9.0.0",
+    "@eslint/js": "^9.0.0",
+    "gulp": "^5.0.0",
+    "gulp-cli": "^3.0.0",
+    "mocha": "^10.3.0",
+    "parcel": "^2.12.0"
+  }
+}
